@@ -1,4 +1,4 @@
-Welcome to the Sqlite3 wiki!
+Welcome to the Sqlite3 wiki![https://github.com/dora-BYR/Sqlite3/wiki](https://github.com/dora-BYR/Sqlite3/wiki)
 #Usage
 ##Sample 1
     // initilize
