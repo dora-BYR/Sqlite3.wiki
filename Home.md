@@ -1,7 +1,6 @@
 Welcome to the Sqlite3 wiki!
-#usage
-void LTest::test1()
-{
+#Usage
+##Test1
     // initilize
     LSqlite::getInstance()->attach("/Users/longhui/Documents/longhui/github_dora/LSqlite/test.db");
 
@@ -51,10 +50,9 @@ void LTest::test1()
     command.execute([=](LSqliteResult * result){
         LLOG("data1-0: id = %s, name = %s", result->getValue("id").c_str(), result->getValue("name").c_str());
     });
-}
 
-void LTest::test2()
-{
+##Test2
+
     // command
     LSqliteCommand command;
     command.attach("/Users/longhui/Documents/longhui/github_dora/LSqlite/test2.db");
@@ -84,5 +82,3 @@ void LTest::test2()
         LLOG("column num = %d", result->getColumn());
         LLOG("data2: id = %s, version = %s", result->getValue("id").c_str(), result->getValue("version").c_str());
     });
-
-}
