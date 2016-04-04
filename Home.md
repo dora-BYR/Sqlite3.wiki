@@ -1,6 +1,6 @@
 Welcome to the Sqlite3 wiki!
 #Usage
-##Sample1
+##Sample 1
     // initilize
     LSqlite::getInstance()->attach("/Users/longhui/Documents/longhui/github_dora/LSqlite/test.db");
 
@@ -52,7 +52,7 @@ Welcome to the Sqlite3 wiki!
         LLOG("data1-0: id = %s, name = %s", result->getValue("id").c_str(), result->getValue("name").c_str());
     });
 
-##Sample2
+##Sample 2
 
     // command
     LSqliteCommand command;
